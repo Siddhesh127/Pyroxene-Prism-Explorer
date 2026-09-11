@@ -800,8 +800,8 @@ def plot_prism(measured_df, equilibrium_df):
     fig.update_layout(
         title=f"PYROXENE PRISM EXPLORER by Siddhesh Jadhav (P = {SELECTED_PRESSURE} kbar)",
         scene=dict(
-            xaxis_title="Fs-Hd Axis",
-            yaxis_title="Di-Hd Axis",
+            xaxis_title="Fs-En Axis",
+            yaxis_title="Hd-Fs Axis",
             zaxis_title="Temperature (°C)"
         )
     )
